@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/parin1213/zundone-cli/compare/v1.0.0...v1.0.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** require patched cac 7.1.1 or newer ([#43](https://github.com/parin1213/zundone-cli/issues/43)) ([83d4297](https://github.com/parin1213/zundone-cli/commit/83d4297aa7a630074bba25f780137c336bddf13f))
+
 ## [1.0.0](https://github.com/parin1213/zundone-cli/compare/v0.1.0...v1.0.0) (2026-06-28)
 
 
