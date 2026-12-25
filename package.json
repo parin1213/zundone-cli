@@ -1,6 +1,6 @@
 {
   "name": "zundone-cli",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "VOICEVOX speaking CLI with HTTP and Docker backends",
   "keywords": [
     "cli",

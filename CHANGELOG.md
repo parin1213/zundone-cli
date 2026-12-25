@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/parin1213/zundone-cli/compare/v1.0.1...v1.0.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **ci:** pin build and release actions to commit SHAs ([0a579fd](https://github.com/parin1213/zundone-cli/commit/0a579fd27bc6e0c5393b693d01461ab3910e9b02))
+
 ## [1.0.1](https://github.com/parin1213/zundone-cli/compare/v1.0.0...v1.0.1) (2026-11-30)
 
 
